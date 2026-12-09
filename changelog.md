@@ -5,6 +5,23 @@ All notable changes to the EDCARTA project management platform will be documente
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.14.0] - Unreleased
+
+This release adds a new Internal role for EDCARTA employees, who can work on the courses they are contracted for and the projects they have tasks in.
+
+### Added
+
+- New Internal user role for EDCARTA employees. System administrators can add Internal users from the Users page. Internal users see only the Courses and Project Management tabs, and their Courses list shows only the courses they have a contract for.
+- Internal users can open any course in a project they work on. Courses they are not contracted for open as view-only with a notice at the top, and only contracted courses can be edited. The project's course list shows which courses are editable and which are view-only.
+- Internal users have an account filter in the top bar that narrows the Courses and Projects lists to one account. It starts on "All accounts".
+- A new "Send invitation" switch on the Add Contract form (system administrators). It is on by default and, when on, the contract amount is required. For Internal users it is locked off: their contract is accepted automatically and has no amount.
+
+### Fixed
+
+### Changed
+
+### Removed
+
 ## [1.13.0]
 
 This release adds new ways to plan and organize project work, improves file handling, and makes a number of usability improvements.
