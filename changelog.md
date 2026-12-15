@@ -20,6 +20,8 @@ This release adds a new Internal role for EDCARTA employees, who can work on the
 
 ### Changed
 
+- Users who have multi-factor authentication enabled now stay signed in for longer. Users without it are still signed out after 24 hours.
+
 ### Removed
 
 ## [1.13.0]
