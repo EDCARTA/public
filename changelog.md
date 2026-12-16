@@ -15,6 +15,7 @@ This release adds a new Internal role for EDCARTA employees, who can work on the
 - Internal users can open any course in a project they work on. Courses they are not contracted for open as view-only with a notice at the top, and only contracted courses can be edited. The project's course list shows which courses are editable and which are view-only.
 - Internal users have an account filter in the top bar that narrows the Courses and Projects lists to one account. It starts on "All accounts".
 - A new "Send invitation" switch on the Add Contract form (system administrators). It is on by default and, when on, the contract amount is required. For Internal users it is locked off: their contract is accepted automatically and has no amount.
+- Tasks in Project Management now link to their course. On a project's task board and on the Project Management Tasks page, the course name opens that course's Tasks tab, and the task page has a new "Open course tasks" link next to the Course field. Tasks without a course have no link.
 
 ### Fixed
 
