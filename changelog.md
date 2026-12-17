@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.14.0] - Unreleased
 
-This release adds a new Internal role for EDCARTA employees, who can work on the courses they are contracted for and the projects they have tasks in.
+This release adds a new Internal role for EDCARTA employees, who can work on the courses they are contracted for and the projects they have tasks in. It also lets course descriptions be formatted with a rich text editor.
 
 ### Added
 
@@ -16,6 +16,7 @@ This release adds a new Internal role for EDCARTA employees, who can work on the
 - Internal users have an account filter in the top bar that narrows the Courses and Projects lists to one account. It starts on "All accounts".
 - A new "Send invitation" switch on the Add Contract form (system administrators). It is on by default and, when on, the contract amount is required. For Internal users it is locked off: their contract is accepted automatically and has no amount.
 - Tasks in Project Management now link to their course. On a project's task board and on the Project Management Tasks page, the course name opens that course's Tasks tab, and the task page has a new "Open course tasks" link next to the Course field. Tasks without a course have no link.
+- The course description on the Course Details page now uses a rich text editor, so it can hold formatted text such as bold, lists, links, images and tables. This is useful for recording details that have no field of their own, for example the weighted grading categories of a course.
 
 ### Fixed
 
