@@ -5,7 +5,7 @@ All notable changes to the EDCARTA project management platform will be documente
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [1.14.0] - Unreleased
+## [1.14.0] - 2026-12-28
 
 This release adds a new Internal role for EDCARTA employees, who can work on the courses they are contracted for and the projects they have tasks in. It also lets course descriptions be formatted with a rich text editor.
 
@@ -26,8 +26,8 @@ This release adds a new Internal role for EDCARTA employees, who can work on the
 
 ### Removed
 
-## [1.13.0]
-
+## [1.13.0] - 2026-10-11
+ 
 This release adds new ways to plan and organize project work, improves file handling, and makes a number of usability improvements.
 
 ### Added
